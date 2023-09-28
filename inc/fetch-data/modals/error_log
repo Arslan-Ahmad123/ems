@@ -1,0 +1,41 @@
+[13-Jan-2023 14:15:00 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[13-Jan-2023 14:15:07 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[13-Jan-2023 14:15:27 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[13-Jan-2023 14:16:01 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[16-Jan-2023 13:22:21 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[16-Jan-2023 13:22:25 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[16-Jan-2023 13:22:27 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[16-Jan-2023 13:22:29 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:48:03 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:48:09 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:48:22 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:48:51 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:49:56 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:49:56 Asia/Karachi] PHP Warning:  Undefined array key "user_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 19
+[25-Jan-2023 18:49:56 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:49:56 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:50:00 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:50:00 Asia/Karachi] PHP Warning:  Undefined array key "user_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 19
+[25-Jan-2023 18:50:00 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:50:00 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:50:24 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:50:24 Asia/Karachi] PHP Warning:  Undefined array key "user_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 19
+[25-Jan-2023 18:50:24 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:50:24 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:50:53 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:50:53 Asia/Karachi] PHP Warning:  Undefined array key "user_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 19
+[25-Jan-2023 18:50:53 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:50:53 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:51:44 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:51:44 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:51:44 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:51:44 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:52:15 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:52:34 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:52:34 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:52:39 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:52:39 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:52:46 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:52:46 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
+[25-Jan-2023 18:52:50 Asia/Karachi] PHP Warning:  Undefined array key "attendance_id" in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 18
+[25-Jan-2023 18:52:50 Asia/Karachi] PHP Warning:  Undefined variable $ouput in /home/nexlvatn/public_html/nex-ems.nexlinks.org/inc/fetch-data/modals/single-attendance-details.php on line 727
